@@ -1,13 +1,16 @@
-<h3>
-- 😅 I'm Gabriel Giaretta and I live in Brazil<br>
-- 🖥️ Currently learning HTML, CSS and javascript<br>
-- 🔭 I’m currently studying computer engineering<br>
-- 💬 Take a look at my latest online project: <a href="https://github.com/gabgiaretta/cep_finder">cep_finder</a><br>
-- 📫 You can find me on <a href="https://www.instagram.com/gabgiaretta/">Instagram</a>
-</h3>
+![Gabriel Giaretta: I turn real problems into software that works](./banner.png)
 
+Hi, I'm Gabriel. I build applications, work with data and create tools with AI.
 
-<!---
-gabgiaretta/gabgiaretta is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+I work in support for a business management system, and many of my project ideas come from the problems I hear about every day. I'm also studying Computer Engineering at UTFPR, in Brazil.
+
+### Projects
+
+- **[QuimiTag](https://github.com/gabgiaretta/QuimiTag)**: an app that reads RFID tags and presents the elements of the periodic table, running on a university kiosk. *Flutter, RFID*
+- **[Prisma Assessoria](https://www.prismaassessoriatoo.com.br/)**: a client website with an automated contact form. *React, n8n*
+- **Call Summary Tool**: transcribes calls locally and summarizes them with AI. Code coming soon. *faster-whisper, Gemma*
+- **Corn Market Sentiment**: my final degree project, using AI to read market sentiment in text. In progress. *NLP*
+
+### Contact
+
+[LinkedIn](https://www.linkedin.com/in/gabriel-giaretta) · [Email](mailto:gabrielpaulukgiaretta@gmail.com)
