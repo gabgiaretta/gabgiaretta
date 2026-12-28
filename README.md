@@ -1,4 +1,4 @@
-![Gabriel Giaretta: I turn real problems into software that works](./banner.png)
+
 
 Hi, I'm Gabriel. I build applications, work with data and create tools with AI.
 
